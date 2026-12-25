@@ -1,0 +1,20 @@
+# VERSECOM
+
+A second-monitor pilot companion for Star Citizen (Windows): ship encyclopedia with in-game prices and money-making guides, live telemetry from the game's official local telemetry API, deck maps, guides and patch notes.
+
+## Download
+
+Get the newest build from **[Releases](https://github.com/mercy1234544/versecom/releases/latest)**:
+
+- `VERSECOM-Setup-<version>.exe`: installer (recommended). Adds Start menu and desktop shortcuts and **updates itself** from this page.
+- `VERSECOM-<version>-portable.exe`: runs without installing. It tells you when a newer version is out.
+
+Windows may show a SmartScreen warning because the files are not code-signed: choose **More info → Run anyway**.
+
+Your hangar, settings and telemetry passphrase are stored in `%APPDATA%\VERSECOM` and are kept across updates and reinstalls.
+
+## Safety
+
+VERSECOM only reads public wiki data and Star Citizen's own local telemetry API (127.0.0.1:2942). The one exception is **Detect what I wear** (since 1.7.1, off until you switch it on): it reads the lines about your own armor and guns in the log file the game writes on your PC, which is not official telemetry. It never reads game memory, injects anything or touches your RSI account.
+
+This repository hosts releases and the update feed. VERSECOM is a fan-made tool and is not affiliated with Cloud Imperium Games or Roberts Space Industries. Star Citizen® is a trademark of Cloud Imperium Rights LLC.
