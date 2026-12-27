@@ -1,6 +1,6 @@
 # VERSECOM
 
-A second-monitor pilot companion for Star Citizen (Windows): ship encyclopedia with in-game prices and money-making guides, live telemetry from the game's official local telemetry API, a star map of Stanton, Pyro and Nyx with your party on it, guides and patch notes.
+A second-monitor pilot companion for Star Citizen (Windows): ship encyclopedia with in-game prices and money-making guides, live telemetry from the game's official local telemetry API, a 3D star map of Stanton, Pyro and Nyx, from the systems down to single places, with your party and the way to your tracked contract on it, guides and patch notes.
 
 ## Download
 
@@ -15,9 +15,10 @@ Your hangar, settings and telemetry passphrase are stored in `%APPDATA%\VERSECOM
 
 ## Safety
 
-VERSECOM reads public data (the Star Citizen Wiki, trade prices) and Star Citizen's own local telemetry API (127.0.0.1:2942). Two more things are off until you switch them on:
+VERSECOM reads public data (the Star Citizen Wiki, trade prices) and Star Citizen's own local telemetry API (127.0.0.1:2942). Three more things are off until you switch them on:
 
 - **Controls**: a button you press in VERSECOM presses the same one in the game, through that same official API.
+- **Voice commands** (since 1.12.0): the speech recognition of Windows listens on your PC, without the internet, only for the phrases VERSECOM knows. Nothing is recorded or sent, and no phrase ever presses anything in the game.
 - **Detect what I wear** (since 1.7.1): VERSECOM reads the lines about your own armor and guns in the log file the game writes on your PC, which is not official telemetry.
 
 If the game asks for its telemetry passphrase, VERSECOM looks for it in the game's settings file on your PC and suggests it. It never reads game memory, injects anything or touches your RSI account.
