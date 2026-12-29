@@ -21,7 +21,9 @@ VERSECOM reads public data (the Star Citizen Wiki, trade prices) and Star Citize
 - **Voice commands** (since 1.12.0): the speech recognition of Windows listens on your PC, without the internet, only for the words VERSECOM knows. Nothing is recorded or sent, and nothing you say ever presses anything in the game.
 - **Detect what I wear** (since 1.7.1): VERSECOM reads the lines about your own armor and guns in the log file the game writes on your PC, which is not official telemetry.
 
-**What others see of you:** nothing, until you join a party or a squad. Only the people in it then see where you are, what you fly and what you are doing. A live party also sees the condition of your ship, your outfit and where you go next, and over the internet your internet address. One switch hides you from your squads, and leaving a party ends it there.
+**What others see of you** (since 1.14.0): everybody in your group can see that you are online, away or in the game, or when you were last here, the squads you are in that others can find, and what you tell on your profile. Never where you are, and one press takes you off that list. Where you are, what you fly and what you are doing only your squads and the friends you accept see, until you hide. A live party also sees the condition of your ship, your outfit and where you go next, and over the internet your internet address; leaving it ends that there. Your place and your ship you can keep private in all of them.
+
+**Discord and Twitch** are optional accounts you can connect once your group has set that up, so that others can write to you there. You sign in on their own page, VERSECOM never gets your password, and they are never a way into VERSECOM.
 
 If the game asks for its telemetry passphrase, VERSECOM looks for it in the game's settings file on your PC and suggests it. It never reads game memory, injects anything or touches your RSI account.
 
